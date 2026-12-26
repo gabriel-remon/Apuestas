@@ -1,0 +1,1 @@
+window.RADAR_CFG={"datos": "datos/", "cifrado": true, "sal": "SfHkRt85DQt2H9c13UnT5A==", "iter": 250000, "guardado": "github", "github": {"repo": "gabriel-remon/Apuestas", "rama": "main", "ruta": "ajustes.json.enc"}};
